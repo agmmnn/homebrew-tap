@@ -1,8 +1,8 @@
 class Devpurge < Formula
   desc "Safe, modular macOS CLI to reclaim disk space from developer caches"
   homepage "https://github.com/agmmnn/devpurge"
-  url "https://github.com/agmmnn/devpurge/archive/refs/tags/v1.1.0.tar.gz"
-  sha256 "9ab2a91d1f7ae3bcfcaf283e291d1a68327f41f070901c50da9f4ab12c8c731b"
+  url "https://github.com/agmmnn/devpurge/archive/refs/tags/v1.2.0.tar.gz"
+  sha256 "32091232671603072ba8f86cf2aabef775cb8df90c8416426c9efe56dc806a62"
   head "https://github.com/agmmnn/devpurge.git", branch: "master"
 
   depends_on :macos
